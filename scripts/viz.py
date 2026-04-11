@@ -33,28 +33,28 @@ def standard_basemap(buildings_gdf, major_highways_gdf, minor_highways_gdf):
         zorder=2
     )
 
-    # scale_length_m = 100
-    # x_start = ax.get_xlim()[0] + 25
-    # y_pos = ax.get_ylim()[0] + 10
+    scale_length_m = 100
+    x_start = ax.get_xlim()[0] + 25
+    y_pos = ax.get_ylim()[0] + 10
 
-    # # Single clean line
-    # ax.plot(
-    #     [x_start, x_start + scale_length_m],
-    #     [y_pos, y_pos],
-    #     color="#1a1a1a",
-    #     linewidth=2,
-    #     solid_capstyle="butt"
-    # )
+    # Single clean line
+    ax.plot(
+        [x_start, x_start + scale_length_m],
+        [y_pos, y_pos],
+        color="#1a1a1a",
+        linewidth=2,
+        solid_capstyle="butt"
+    )
 
-    # # End ticks
-    # for x in [x_start, x_start + scale_length_m]:
-    #     ax.plot([x, x], [y_pos - 5, y_pos + 5],
-    #             color="#1a1a1a", linewidth=2)
+    # End ticks
+    for x in [x_start, x_start + scale_length_m]:
+        ax.plot([x, x], [y_pos - 5, y_pos + 5],
+                color="#1a1a1a", linewidth=2)
 
-    # # Label
-    # ax.text(x_start + scale_length_m / 2, y_pos - 25,
-    #         "100 m", ha="center", fontsize=7,
-    #         color="#1a1a1a")
+    # Label
+    ax.text(x_start + scale_length_m / 2, y_pos - 25,
+            "100 m", ha="center", fontsize=7,
+            color="#1a1a1a")
 
         
     minor_highways_gdf.plot(
