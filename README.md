@@ -170,13 +170,7 @@ pip install geopandas matplotlib shapely osmnx jupyter pandas
 - `data/3_presentation_layers/still-*.svg` - Segment-by-segment presentation maps
 
 ### Presentation
-- `slides.pdf` / `slides.pptx` - Full presentation deck with findings and recommendations
-
-## Contact & Attribution
-
-For questions about the methodology or findings, please refer to the project documentation or contact the project team.
-
----
+- `slides.pdf` / `slides.pptx` - Full presentation deck with findings and recommendation
 
 ## AI Generation Disclosure
 
