@@ -1,0 +1,7 @@
+geopandas
+shapely
+matplotlib
+mapclassify
+osmnx
+pandas
+jupyterlab
